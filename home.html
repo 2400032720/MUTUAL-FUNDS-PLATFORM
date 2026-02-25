@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <h2>MUTUAL FUNDS</h2>
+        <a href="#">HOME</a>
+        <a href="#">COMPARE</a>
+        <a href="#">FUNDS</a>
+        <a href="#">PROFILE</a>
+    </div>
+    <div class="nav-right">
+        <button onclick="logout()">Logout</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1624996752380-8ec242e0f85d">
+    <div class="hero-text">
+        <h1>Welcome to Your Investment Dashboard</h1>
+    </div>
+</section>
+
+<script>
+if (!localStorage.getItem("loggedInUser")) {
+    window.location.href = "index.html";
+}
+
+function logout() {
+    localStorage.removeItem("loggedInUser");
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

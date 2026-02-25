@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mutual Fund Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+    <h1>Welcome to Mutual Funds</h1>
+</div>
+
+<!-- Landing -->
+<div id="landing" class="hidden landing-bg">
+    <div class="overlay">
+        <h2>Mutual Fund Investment Platform</h2>
+        <button onclick="showRoles()">Get Started</button>
+    </div>
+</div>
+
+<!-- Role Selection -->
+<div id="roles" class="hidden">
+    <div class="overlay">
+        <h2>Select Your Role</h2>
+        <button onclick="openAuth('Admin')">Admin</button>
+        <button onclick="openAuth('Investor')">Investor</button>
+        <button onclick="openAuth('Financial Advisor')">Financial Advisor</button>
+        <button onclick="openAuth('Data Analyst')">Data Analyst</button>
+    </div>
+</div>
+
+<!-- Login -->
+<div id="auth" class="hidden">
+    <div class="overlay">
+        <h2 id="roleTitle"></h2>
+        <input type="email" id="loginEmail" placeholder="Email"><br><br>
+        <input type="password" id="loginPassword" placeholder="Password"><br><br>
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" class="hidden">
+
+    <nav>
+        <div>MUTUAL FUNDS</div>
+        <div>
+            <a href="#" onclick="showHome()">Home</a>
+            <a href="#" onclick="showFunds()">Funds</a>
+            <a href="#" onclick="showCompare()">Compare</a>
+            <a href="#" onclick="showProfile()">Profile</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </div>
+    </nav>
+
+    <div id="content"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
